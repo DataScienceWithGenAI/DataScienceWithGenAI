@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hi, I'm a Data Science Student!
 
-<!--
-**DataScienceWithGenAI/DataScienceWithGenAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Passionate about Data Science, Generative AI & AI Agents.
 
-Here are some ideas to get you started:
+### 🧠 Currently Learning
+- Python & SQL
+- Data Science & Data Analytics
+- Machine Learning & Deep Learning
+- Generative AI & LLMs
+- RAG, LangChain & AI Agents
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Skills & Technologies
+- **Languages:** Python, SQL
+- **Libraries:** NumPy, Pandas, Matplotlib
+- **Machine Learning:** Scikit-learn
+- **Generative AI:** LLMs, RAG, LangChain
+
+### 🎯 My Goals
+- Build real-world AI projects.
+- Explore Agentic AI.
+- Contribute to open source.
+- Keep learning and growing.
+
+### 🤝 Let's Connect
+Always open to learning and collaboration!
+
+⭐ Learning Today, Building Tomorrow!
